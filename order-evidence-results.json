@@ -1,0 +1,111 @@
+{
+  "kind": "synthetic_read_only_evidence_checks",
+  "results": [
+    {
+      "scenario": "approved_only",
+      "recorded_decision": "allow",
+      "execution_evidence": "no_submission_recorded",
+      "filled_qty": null,
+      "errors": [],
+      "warnings": [],
+      "authority_verified": false,
+      "resubmission_authorized": false
+    },
+    {
+      "scenario": "submission_timed_out",
+      "recorded_decision": "allow",
+      "execution_evidence": "unknown",
+      "filled_qty": null,
+      "errors": [],
+      "warnings": [],
+      "authority_verified": false,
+      "resubmission_authorized": false
+    },
+    {
+      "scenario": "accepted_not_filled",
+      "recorded_decision": "allow",
+      "execution_evidence": "open",
+      "filled_qty": "0",
+      "errors": [],
+      "warnings": [],
+      "authority_verified": false,
+      "resubmission_authorized": false
+    },
+    {
+      "scenario": "partial_fill",
+      "recorded_decision": "allow",
+      "execution_evidence": "partial",
+      "filled_qty": "4",
+      "errors": [],
+      "warnings": [],
+      "authority_verified": false,
+      "resubmission_authorized": false
+    },
+    {
+      "scenario": "fully_filled",
+      "recorded_decision": "allow",
+      "execution_evidence": "filled",
+      "filled_qty": "10",
+      "errors": [],
+      "warnings": [],
+      "authority_verified": false,
+      "resubmission_authorized": false
+    },
+    {
+      "scenario": "broker_rejected",
+      "recorded_decision": "allow",
+      "execution_evidence": "rejected",
+      "filled_qty": "0",
+      "errors": [],
+      "warnings": [],
+      "authority_verified": false,
+      "resubmission_authorized": false
+    },
+    {
+      "scenario": "canceled_after_partial_fill",
+      "recorded_decision": "allow",
+      "execution_evidence": "canceled",
+      "filled_qty": "4",
+      "errors": [],
+      "warnings": [],
+      "authority_verified": false,
+      "resubmission_authorized": false
+    },
+    {
+      "scenario": "denied_but_broker_filled",
+      "recorded_decision": "deny",
+      "execution_evidence": "filled",
+      "filled_qty": "10",
+      "errors": [],
+      "warnings": [
+        "broker_activity_without_allowed_decision"
+      ],
+      "authority_verified": false,
+      "resubmission_authorized": false
+    },
+    {
+      "scenario": "wrong_account",
+      "recorded_decision": "allow",
+      "execution_evidence": "inconsistent_evidence",
+      "filled_qty": null,
+      "errors": [
+        "broker_account_id_mismatch"
+      ],
+      "warnings": [],
+      "authority_verified": false,
+      "resubmission_authorized": false
+    },
+    {
+      "scenario": "false_fill_status",
+      "recorded_decision": "allow",
+      "execution_evidence": "inconsistent_evidence",
+      "filled_qty": null,
+      "errors": [
+        "status_quantity_conflict"
+      ],
+      "warnings": [],
+      "authority_verified": false,
+      "resubmission_authorized": false
+    }
+  ]
+}
