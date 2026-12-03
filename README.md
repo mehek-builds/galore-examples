@@ -14,6 +14,10 @@ python3 order_retry_journal_test.py
 
 The pre-trade example prints fourteen hypothetical decisions. The SQLite journal prints thirteen scenarios and its test file runs twelve behavior checks, including concurrent writers, restart recovery, payload conflicts, revoked permissions and terminal outcome transitions. Expected JSON outputs are included.
 
+## Reproducible checks
+
+The public example workflow runs the twelve retry behavior checks and compares both programs with their published JSON outputs on Python 3.10 and 3.13. [View actual run results](https://github.com/mehek-builds/galore-examples/actions/workflows/examples.yml). Passing these local examples does not certify the Galore Gate service or live broker execution.
+
 ## What to inspect
 
 - [Fail-closed pre-trade checks](https://trygalore.com/learn/pre-trade-check-python): reject unavailable account state, invalid values and mismatched or expired permissions.

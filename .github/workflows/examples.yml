@@ -1,0 +1,32 @@
+name: Public example checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  examples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      matrix:
+        python-version: ['3.10', '3.13']
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Test retry, revocation and concurrent writers
+        run: python order_retry_journal_test.py
+      - name: Reproduce published scenario results
+        run: |
+          python - <<'PY'
+          import json
+          import subprocess
+          from pathlib import Path
+          for script, expected in [('pre_trade_check.py', 'pre-trade-results.json'), ('order_retry_journal.py', 'order-retry-results.json')]:
+              actual = subprocess.run(['python', script], check=True, capture_output=True, text=True, timeout=15)
+              assert json.loads(actual.stdout) == json.loads(Path(expected).read_text()), script
+          PY
