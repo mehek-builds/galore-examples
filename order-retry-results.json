@@ -1,0 +1,59 @@
+{
+  "example": "local SQLite retry journal",
+  "broker_requests": 0,
+  "dispatch_claims_for_simulation": 1,
+  "results": [
+    {
+      "scenario": "first_intent",
+      "result": "reserved_for_simulation"
+    },
+    {
+      "scenario": "first_dispatch_claim",
+      "result": "dispatch_once_for_simulation"
+    },
+    {
+      "scenario": "retry_after_unknown_outcome",
+      "result": "reconcile_required"
+    },
+    {
+      "scenario": "second_dispatch_claim",
+      "result": "reconcile_required"
+    },
+    {
+      "scenario": "same_key_changed_order",
+      "result": "idempotency_conflict"
+    },
+    {
+      "scenario": "retry_after_restart",
+      "result": "reconcile_required"
+    },
+    {
+      "scenario": "acknowledged_is_not_filled",
+      "result": "ACKNOWLEDGED"
+    },
+    {
+      "scenario": "retry_after_fill",
+      "result": "already_recorded"
+    },
+    {
+      "scenario": "wrong_agent",
+      "result": "identity_mismatch"
+    },
+    {
+      "scenario": "invalid_quantity",
+      "result": "invalid_intent"
+    },
+    {
+      "scenario": "new_order_after_revoke",
+      "result": "permission_revoked"
+    },
+    {
+      "scenario": "revoke_between_reserve_and_dispatch",
+      "result": "permission_revoked"
+    },
+    {
+      "scenario": "expiry_boundary",
+      "result": "permission_expired"
+    }
+  ]
+}

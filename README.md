@@ -1,0 +1,30 @@
+# Galore trading-agent examples
+
+First-party educational reference code from [Galore](https://trygalore.com/). These are the same public downloads served on trygalore.com. They are not a third-party endorsement, a Galore Gate SDK or a live trading system.
+
+## Run locally
+
+Python 3.10 or later, standard library only. No package installation, credentials, network requests or broker orders.
+
+```sh
+python3 pre_trade_check.py
+python3 order_retry_journal.py
+python3 order_retry_journal_test.py
+```
+
+The pre-trade example prints fourteen hypothetical decisions. The SQLite journal prints thirteen scenarios and its test file runs twelve behavior checks, including concurrent writers, restart recovery, payload conflicts, revoked permissions and terminal outcome transitions. Expected JSON outputs are included.
+
+## What to inspect
+
+- [Fail-closed pre-trade checks](https://trygalore.com/learn/pre-trade-check-python): reject unavailable account state, invalid values and mismatched or expired permissions.
+- [Order retries and revoked permissions](https://trygalore.com/learn/prevent-duplicate-trading-orders): persist one intended order, keep unknown outcomes unresolved, and recheck permission before a local dispatch claim.
+- [Compare integration approaches](https://trygalore.com/compare/pre-trade-tools): distinguish a permission gateway, a self-hosted risk system, a policy verdict and a broker API.
+- [Galore integration scope](https://trygalore.com/developers): current recorded Gate execution evidence is Alpaca paper trading. The separate public paper-account API is a different surface.
+
+## Boundaries
+
+The caller, clock and supplied account evidence are trusted inputs. These examples implement no authentication, broker connection, financial exposure reservation, live execution or complete production risk engine. The SQLite audit table is not an immutable archive. A local database transaction does not establish exactly-once execution at a broker. Read each guide before adapting the code.
+
+Galore checks orders supplied by an agent; it does not choose investments. Additional broker support, live execution and proposed cover require separate evidence and terms. Request the actual integration contract before connecting an account.
+
+This repository mirrors public educational downloads. It contains no private Galore application source or account data.

@@ -1,0 +1,62 @@
+{
+  "mode": "local_simulation_only",
+  "broker_requests": 0,
+  "results": [
+    {
+      "scenario": "within_limits",
+      "decision": "allowed_for_simulation"
+    },
+    {
+      "scenario": "authority_not_verified",
+      "decision": "authority_unverified"
+    },
+    {
+      "scenario": "revoked_permission",
+      "decision": "permission_revoked"
+    },
+    {
+      "scenario": "expired_permission",
+      "decision": "permission_expired"
+    },
+    {
+      "scenario": "different_account",
+      "decision": "identity_mismatch"
+    },
+    {
+      "scenario": "different_agent",
+      "decision": "identity_mismatch"
+    },
+    {
+      "scenario": "unapproved_symbol",
+      "decision": "symbol_not_allowed"
+    },
+    {
+      "scenario": "missing_position_lookup",
+      "decision": "account_state_unknown"
+    },
+    {
+      "scenario": "stale_account_snapshot",
+      "decision": "account_state_stale"
+    },
+    {
+      "scenario": "closed_session",
+      "decision": "session_not_allowed"
+    },
+    {
+      "scenario": "oversized_order",
+      "decision": "order_limit_exceeded"
+    },
+    {
+      "scenario": "oversized_position",
+      "decision": "position_limit_exceeded"
+    },
+    {
+      "scenario": "insufficient_buying_power",
+      "decision": "buying_power_exceeded"
+    },
+    {
+      "scenario": "nonfinite_quote",
+      "decision": "invalid_numeric_input"
+    }
+  ]
+}
