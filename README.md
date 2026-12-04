@@ -13,7 +13,7 @@ The actual Gate runtime is separate from the educational Python programs in this
 - [Machine-readable contract](https://trygalore.com/releases/galore-gate-evaluation/0.1.0-eval.1/integration-contract.json) and [captured evaluation results](https://trygalore.com/releases/galore-gate-evaluation/0.1.0-eval.1/verification.json).
 - [Broker and AI-tool integration paths](https://trygalore.com/developers/broker-and-ai-tool-integration): distinguish a review-only chat handoff from a Gate broker adapter.
 
-The runnable Gate source package is not publicly downloadable yet. Public documentation and captured checks do not grant a software license or independently certify production reliability. Recorded broker-connected execution evidence is Alpaca paper trading. A self-service live-broker SDK, per-account Gate tariff, arbitrary broker certification and immutable external audit archive are not established by these downloads.
+The [runnable Gate evaluator and tests](https://github.com/mehek-builds/galore-gate-evaluation) and [versioned package](https://trygalore.com/releases/galore-gate-evaluation/0.1.0-eval.1/galore-gate-evaluation-0.1.0-eval.1.tgz) are public. The package retains its UNLICENSED designation and does not assert an open-source license grant. Public source and captured checks do not independently certify production reliability. Recorded broker-connected execution evidence is Alpaca paper trading. A self-service live-broker SDK, per-account Gate tariff, arbitrary broker certification and immutable external audit archive are not established by these downloads.
 
 ## Run locally
 
