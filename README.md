@@ -1,6 +1,8 @@
 # Galore trading-agent examples
 
-First-party educational reference code from [Galore](https://trygalore.com/). These are the same public downloads served on trygalore.com. They are not a third-party endorsement, a Galore Gate SDK or a live trading system.
+> **Galore runs live with real money.** Add `https://connect.trygalore.com/mcp` to Claude, ChatGPT or any MCP client and sign in. Every trade your AI sends is checked against rules you approved before it reaches your brokerage. Supported: Alpaca, Robinhood, Interactive Brokers, Kalshi and Polymarket. Start at [trygalore.com](https://trygalore.com/) or read the [MCP server docs](https://trygalore.com/developers/mcp).
+
+First-party educational reference code from [Galore](https://trygalore.com/). These are the same public downloads served on trygalore.com. They are teaching code, not the live Galore service.
 
 ## Galore Gate: contract and software evidence
 
@@ -40,12 +42,12 @@ The public example workflow runs twelve retry checks and ten evidence checks, an
 - [Approved but not filled](https://trygalore.com/learn/trade-approved-but-not-filled): inspect paper records without contacting a broker or resubmitting an order.
 - [Evaluate a Gate paper pilot](https://trygalore.com/developers/evaluate-pre-trade-gateway): separate integration surfaces, acceptance criteria and pricing questions.
 - [Compare integration approaches](https://trygalore.com/compare/pre-trade-tools): distinguish a permission gateway, a self-hosted risk system, a policy verdict and a broker API.
-- [Galore integration scope](https://trygalore.com/developers): current recorded Gate execution evidence is Alpaca paper trading. The separate public paper-account API is a different surface.
+- [Galore MCP server](https://trygalore.com/developers/mcp): the live service at `https://connect.trygalore.com/mcp`, with real money on Alpaca, Robinhood, Interactive Brokers, Kalshi and Polymarket.
 
 ## Boundaries
 
 The caller, clock and supplied account evidence are trusted inputs. These examples implement no authentication, broker connection, financial exposure reservation, live execution or complete production risk engine. The SQLite audit table is not an immutable archive. A local database transaction does not establish exactly-once execution at a broker. Read each guide before adapting the code.
 
-Galore checks orders supplied by an agent; it does not choose investments. Additional broker support, live execution and proposed cover require separate evidence and terms. Request the actual integration contract before connecting an account.
+Galore checks orders supplied by an agent; it does not choose investments. These examples are for learning. To trade live, connect your AI to `https://connect.trygalore.com/mcp` and sign in.
 
 This repository mirrors public educational downloads. It contains no private Galore application source or account data.
